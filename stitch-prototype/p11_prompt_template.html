@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P14｜升級版研究題目發想提示詞</title>
+  <style>
+    :root {
+      --stage-bg: #DCE3DF;
+      --bg-canvas: linear-gradient(135deg, #FFFFFFFA, #F8F6EEFC), #FAF8F2;
+      --bg-card: #FFFFFF;
+      --bg-parchment: #F6F1E4;
+      --bg-parchment-chip: #EAD9AF;
+      --text-heading: #1E3231;
+      --text-body: #25302E;
+      --text-muted: #52625E;
+      --accent: #2E6F8E; /* 模組二：群青湖藍 */
+      --badge-reason-bg: #233B39;
+      --badge-reason-fg: #F8F7F2;
+      --border-subtle: rgba(30, 50, 49, 0.14);
+      --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      font-family: var(--font-sans);
+      background: radial-gradient(circle at 20% 20%, rgba(46, 111, 142, 0.12), transparent 50%), var(--stage-bg);
+      color: var(--text-body);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      width: min(100vw, 177.778vh);
+      background: var(--bg-canvas);
+      padding-block: clamp(38px, 4.2vh, 70px);
+      padding-inline: 6%;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 60px rgba(30, 50, 49, 0.16);
+      overflow: hidden;
+    }
+
+    /* 左側模組色條 */
+    .slide::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: clamp(8px, 0.65vw, 12px);
+      background: var(--accent);
+    }
+
+    /* 進度條 */
+    .progress-bar {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 5px;
+      width: calc(100% * 14 / 48);
+      background: var(--accent);
+    }
+
+    /* 固定 20% 高度頁首 */
+    .header {
+      height: 20%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 2rem;
+      padding-bottom: clamp(14px, 1.5vh, 22px);
+      border-bottom: 1px solid var(--border-subtle);
+      flex-shrink: 0;
+    }
+
+    .header-left {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .kicker {
+      font-size: clamp(22px, 1.5vw, 28px);
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    h1 {
+      font-size: clamp(38px, 3.4vw, 58px);
+      font-weight: 900;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: var(--text-heading);
+      white-space: nowrap;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 1.5vw, 24px);
+      padding-bottom: 4px;
+    }
+
+    .tier-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--badge-reason-bg);
+      color: var(--badge-reason-fg);
+      font-size: clamp(17px, 1.2vw, 21px);
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+
+    .slide-num {
+      font-size: clamp(34px, 3vw, 52px);
+      font-weight: 900;
+      line-height: 1;
+      color: var(--accent);
+    }
+
+    /* 80% 內容區：一頁只放兩大乾淨焦點 */
+    .body {
+      height: 80%;
+      padding-top: clamp(24px, 2.5vh, 40px);
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: clamp(28px, 3.5vw, 56px);
+      align-items: center;
+    }
+
+    /* 左側大字 Prompt 羊皮紙框（完全比照 Slide 30 blockquote 大字級） */
+    .prompt-box {
+      position: relative;
+      background: var(--bg-parchment);
+      border-left: 7px solid var(--accent);
+      border-radius: 10px;
+      padding: clamp(26px, 2.4vw, 40px);
+      box-shadow: 0 8px 24px rgba(30, 50, 49, 0.06);
+    }
+
+    .prompt-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: clamp(14px, 1.4vh, 20px);
+    }
+
+    .prompt-label {
+      font-size: clamp(20px, 1.35vw, 24px);
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .copy-btn {
+      font-family: var(--font-sans);
+      font-size: clamp(16px, 1.1vw, 19px);
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(30, 50, 49, 0.22);
+      background: #FFFFFF;
+      color: var(--text-heading);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .copy-btn:hover { background: var(--text-heading); color: #FFFFFF; }
+    .copy-btn.copied { background: #3F7668; border-color: #3F7668; color: #FFFFFF; }
+
+    .prompt-text {
+      font-size: clamp(22px, 1.58vw, 29px);
+      font-weight: 500;
+      line-height: 1.58;
+      color: var(--text-body);
+    }
+
+    .chip {
+      display: inline-block;
+      background: var(--bg-parchment-chip);
+      color: var(--text-heading);
+      font-weight: 800;
+      padding: 0 8px;
+      border-radius: 6px;
+      margin: 0 2px;
+    }
+
+    /* 右側單一乾淨焦點卡：學生先填的四件事 */
+    .focus-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-top: 5px solid var(--accent);
+      border-radius: 12px;
+      padding: clamp(24px, 2.2vw, 36px);
+      box-shadow: 0 8px 24px rgba(30, 50, 49, 0.06);
+    }
+
+    .focus-card h2 {
+      font-size: clamp(25px, 1.75vw, 32px);
+      font-weight: 900;
+      color: var(--text-heading);
+      margin-bottom: clamp(16px, 1.8vh, 24px);
+    }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(14px, 1.6vh, 22px);
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      font-size: clamp(22px, 1.52vw, 27px);
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--text-body);
+    }
+
+    .num-dot {
+      flex-shrink: 0;
+      width: 1.5em;
+      height: 1.5em;
+      border-radius: 9999px;
+      background: rgba(46, 111, 142, 0.14);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85em;
+      font-weight: 900;
+    }
+
+    /* 極簡底部頁碼與半透明導覽 */
+    .counter {
+      position: absolute;
+      bottom: 14px;
+      left: clamp(20px, 2vw, 32px);
+      font-size: 14px;
+      font-weight: 800;
+      color: rgba(30, 50, 49, 0.65);
+    }
+
+    .controls {
+      position: absolute;
+      bottom: 12px;
+      right: 18px;
+      display: flex;
+      gap: 8px;
+      opacity: 0.22;
+      transition: opacity 0.2s ease;
+    }
+
+    .controls:hover { opacity: 1; }
+
+    .ctrl-btn {
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 9999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--text-heading);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <article class="slide">
+    <header class="header">
+      <div class="header-left">
+        <div class="kicker">模組二｜研究問題演化</div>
+        <h1>升級版研究題目發想提示詞</h1>
+      </div>
+      <div class="header-right">
+        <span class="tier-badge">🧠 高階推理模型</span>
+        <span class="slide-num">14</span>
+      </div>
+    </header>
+
+    <div class="body">
+      <blockquote class="prompt-box">
+        <div class="prompt-top">
+          <span class="prompt-label">可直接複製給學生使用的提示詞</span>
+          <button id="copyBtn" class="copy-btn" onclick="copyPrompt()">📋 複製提示詞</button>
+        </div>
+        <p id="promptText" class="prompt-text">
+          請根據我的 <span class="chip">[原始觀察]</span>、<span class="chip">[研究類型]</span>、<span class="chip">[現有器材與時間限制]</span> 與 <span class="chip">[目前卡住之處]</span>，提出 3 個差異明確且可驗證的方向。每個方向請列出：核心研究問題、最大研究瓶頸，以及 2 個優先查證的關鍵字。
+        </p>
+      </blockquote>
+
+      <aside class="focus-card">
+        <h2>學生必須先自己填的四件事</h2>
+        <ul class="check-list">
+          <li><span class="num-dot">1</span><span>真實的生活觀察</span></li>
+          <li><span class="num-dot">2</span><span>想做的研究類型</span></li>
+          <li><span class="num-dot">3</span><span>器材與時間邊界</span></li>
+          <li><span class="num-dot">4</span><span>現在卡住的問題</span></li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="counter">14 / 48</div>
+    <div class="controls">
+      <button class="ctrl-btn">目錄</button>
+      <button class="ctrl-btn">備忘</button>
+      <button class="ctrl-btn">全螢幕</button>
+    </div>
+    <div class="progress-bar"></div>
+  </article>
+
+  <script>
+    function copyPrompt() {
+      const text = document.getElementById('promptText').innerText.replace(/\s+/g, ' ').trim();
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById('copyBtn');
+        btn.textContent = '已複製 ✓';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = '📋 複製提示詞';
+          btn.classList.remove('copied');
+        }, 1800);
+      });
+    }
+  </script>
+</body>
+</html>
