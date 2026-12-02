@@ -233,6 +233,27 @@ function renderItems(slide) {
   return group;
 }
 
+function renderQr(slide) {
+  const [url, src] = slide.qr.split(" | ").map(s => s.trim());
+  const box = node("div", "cover-qr");
+  const openBtn = node("button", "qr-open");
+  openBtn.type = "button";
+  openBtn.title = "點擊放大 QR Code";
+  openBtn.setAttribute("aria-label", "放大線上簡報 QR Code");
+  openBtn.append(picture(src, "線上簡報 QR Code：" + url));
+  openBtn.addEventListener("click", event => {
+    event.stopPropagation();
+    const enlargedImg = picture(src, "線上簡報 QR Code", "enlarged qr-enlarged");
+    const modalUrl = makeLink(url + " | " + url, "qr-modal-url");
+    openPanel("線上簡報 QR Code", [enlargedImg, modalUrl], "image");
+  });
+
+  const info = node("div", "qr-info");
+  info.append(node("span", "qr-label", "線上簡報（點擊 QR Code 可放大）"), makeLink(url + " | " + url, "qr-url"));
+  box.append(openBtn, info);
+  return box;
+}
+
 function renderSlide(slide, index) {
   const article = node("article", "slide " + slide.layout + " m" + slide.module);
   article.dataset.page = slide.id;
@@ -278,6 +299,7 @@ function renderSlide(slide, index) {
       logos.append(...slide.logos.map(([src, alt]) => picture(src, alt)));
       group.append(logos);
     }
+    if (slide.qr) group.append(renderQr(slide));
 
     if (slide.variant === "cover") {
       const coverText = node("div", "cover-text");

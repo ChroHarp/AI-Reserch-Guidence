@@ -133,6 +133,76 @@ button:disabled { opacity: .38; }
   mix-blend-mode: multiply;
 }
 
+/* Cover QR Code & Live URL (P01) */
+.cover-qr {
+  display: inline-flex;
+  align-items: center;
+  gap: .72em;
+  margin-top: .55em;
+  padding: .48em .82em .48em .52em;
+  border-radius: 12px;
+  border: 1px solid rgb(30 50 49 / 14%);
+  background: rgb(255 254 250 / 88%);
+  box-shadow: 0 6px 18px rgb(30 50 49 / 6%);
+  align-self: flex-start;
+}
+.qr-open, .qr-open:enabled:hover {
+  padding: 4px;
+  border: 1px solid rgb(30 50 49 / 16%);
+  border-radius: 8px;
+  background: #fff;
+  cursor: zoom-in;
+  flex-shrink: 0;
+}
+.qr-open img {
+  display: block;
+  width: clamp(72px, 5.6cqw, 98px);
+  height: clamp(72px, 5.6cqw, 98px);
+  image-rendering: pixelated;
+}
+.qr-info {
+  display: flex;
+  flex-direction: column;
+  gap: .15em;
+  min-width: 0;
+}
+.qr-label {
+  font-size: .74em;
+  font-weight: 800;
+  color: var(--accent-ink);
+}
+.qr-url {
+  font-size: clamp(16px, 1.15cqw, 20px);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--text-heading);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-all;
+}
+.qr-enlarged {
+  width: min(390px, 52dvh);
+  height: auto;
+  image-rendering: pixelated;
+  padding: 16px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid rgb(30 50 49 / 14%);
+  box-shadow: 0 12px 32px rgb(30 50 49 / 10%);
+}
+.qr-modal-url {
+  display: block;
+  margin: .9em auto .2em;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: clamp(20px, 1.8vw, 28px);
+  font-weight: 800;
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  word-break: break-all;
+}
+
 /* Notion Command Center Editorial Diagram (P09) */
 .notion-hub-wrap {
   width: 100%;

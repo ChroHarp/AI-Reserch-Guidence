@@ -5,6 +5,7 @@ layout: T1
 variant: cover
 image: stitch-prototype/cover_botanical_illustration.jpg | 研究筆記與植物標本
 logo: assets/legacy/logo/image3.png | 教育部資優央團
+qr: https://ai-reserch-guidence.vercel.app/ | assets/generated/cover_qr.png
 badge: 
 - 從研究問題演化、高階提問，到跨領域查證與使用邊界。
 - 陳隆期 老師
@@ -12,7 +13,7 @@ notes: 開場請老師想起最近一次學生帶著 AI 給的答案來找自己
 
 ---
 
-# AI 可以加入的四個指導關鍵
+# AI 可以加入的四個指導環節
 module: 1
 duration: 2
 layout: T2
@@ -80,7 +81,7 @@ notes: 介紹蕭偉智老師的實務觀察。請聽眾試著替換一個「顯�
 
 ---
 
-# 不要用同一種方式問 AI
+# 斯斯有三種，AI用法也不只一種
 module: 1
 duration: 3
 layout: T2
@@ -93,7 +94,7 @@ notes: 以同一份棋規示範三種委派方式。Agent 可以執行測試，�
 
 ---
 
-# AI 時代研究教育三層架構
+# AI 時代研究教育三層變化
 module: 1
 duration: 3
 layout: T2
@@ -107,7 +108,7 @@ notes: 依次問能做什麼、品質如何改進、學生須負責什麼。之�
 
 ---
 
-# 使用 Notion 當資料基地
+# 使用 Notion 當資料核心
 module: 1
 duration: 2
 layout: T5
@@ -140,7 +141,7 @@ notes: 用一段只有日期、想法和下次工作項目的白板筆記示範�
 
 ---
 
-# 起步時，不要硬逼學生讀完整篇文獻
+# 起步時，先不要逼學生讀完整篇文獻
 module: 1
 duration: 2
 layout: T1
@@ -151,7 +152,7 @@ notes: Mentor-as-co-author 的起步姿態是陪學生克服「文獻恐懼症�
 
 ---
 
-# 找題目最怕只問十個點子
+# Garbage In, Garbage Out
 module: 2
 duration: 2
 layout: T2

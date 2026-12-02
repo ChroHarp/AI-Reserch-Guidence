@@ -35,7 +35,7 @@ export function parseSlides(markdown) {
         slide.items[slide.items.length - 1].bullets.push(subBullet[1].trim());
         continue;
       }
-      const field = line.match(/^(module|duration|layout|badge|skip|reveal|prompt|notes|caption|image|logo|link|source|variant|embed|blend):\s*(.*)$/);
+      const field = line.match(/^(module|duration|layout|badge|skip|reveal|prompt|notes|caption|image|logo|link|source|variant|embed|blend|qr):\s*(.*)$/);
       if (!field) continue;
       const [, key, value] = field;
       if (key === "image" || key === "logo") {
