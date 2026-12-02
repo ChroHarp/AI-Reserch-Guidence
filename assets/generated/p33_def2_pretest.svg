@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="wash2" cx="50%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#52796F" stop-opacity=".18"/>
+      <stop offset="70%" stop-color="#C9A227" stop-opacity=".1"/>
+      <stop offset="100%" stop-color="#52796F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="164" r="118" fill="url(#wash2)"/>
+  <!-- Wooden test tube rack -->
+  <g transform="translate(52 72)">
+    <rect x="12" y="138" width="144" height="14" rx="4" fill="#D7BC8A" stroke="#2F3E46" stroke-width="2.2"/>
+    <rect x="20" y="64" width="128" height="10" rx="3" fill="#E6CFA3" stroke="#2F3E46" stroke-width="2"/>
+    <line x1="26" y1="74" x2="26" y2="138" stroke="#2F3E46" stroke-width="3"/>
+    <line x1="142" y1="74" x2="142" y2="138" stroke="#2F3E46" stroke-width="3"/>
+    <!-- Test tube 1 (sage sample) -->
+    <path d="M46 22 H72 V116 C72 124 66 130 59 130 C52 130 46 124 46 116 Z" fill="#FFFDF8" fill-opacity=".8" stroke="#2F3E46" stroke-width="2.2"/>
+    <path d="M48 68 H70 V115 C70 122 65 127 59 127 C53 127 48 122 48 115 Z" fill="#52796F" fill-opacity=".55"/>
+    <path d="M42 22 H76" stroke="#2F3E46" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Test tube 2 (terracotta control) -->
+    <path d="M96 22 H122 V116 C122 124 116 130 109 130 C102 130 96 124 96 116 Z" fill="#FFFDF8" fill-opacity=".8" stroke="#2F3E46" stroke-width="2.2"/>
+    <path d="M98 84 H120 V115 C120 122 115 127 109 127 C103 127 98 122 98 115 Z" fill="#C96444" fill-opacity=".48"/>
+    <path d="M92 22 H126" stroke="#2F3E46" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <!-- Antique brass pocket stopwatch -->
+  <g transform="translate(178 134)">
+    <rect x="34" y="2" width="16" height="10" rx="2" fill="#C49A3A" stroke="#2F3E46" stroke-width="2"/>
+    <circle cx="42" cy="50" r="38" fill="#E9D8A6" stroke="#2F3E46" stroke-width="2.6"/>
+    <circle cx="42" cy="50" r="30" fill="#FFFDF8" stroke="#2F3E46" stroke-width="1.8"/>
+    <path d="M42 24 V29 M42 71 V76 M16 50 H21 M63 50 H68" stroke="#2F3E46" stroke-width="2" stroke-linecap="round"/>
+    <path d="M42 50 L42 32 M42 50 L56 58" stroke="#C96444" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="42" cy="50" r="3.5" fill="#2F3E46"/>
+  </g>
+  <!-- Botanical leaf sprig -->
+  <path d="M84 246 C106 238 128 240 148 250" stroke="#2F3E46" stroke-width="2" stroke-linecap="round"/>
+  <path d="M98 242 C96 226 112 220 122 232 C114 242 104 244 98 242 Z" fill="#7FA08E" fill-opacity=".72" stroke="#2F3E46" stroke-width="1.6"/>
+  <path d="M126 244 C132 230 148 228 154 240 C144 248 132 248 126 244 Z" fill="#52796F" fill-opacity=".68" stroke="#2F3E46" stroke-width="1.6"/>
+</svg>

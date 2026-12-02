@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="wash4" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#C96444" stop-opacity=".14"/>
+      <stop offset="70%" stop-color="#C49A3A" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#C49A3A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="160" r="120" fill="url(#wash4)"/>
+  <!-- Open revision notebook -->
+  <g transform="translate(46 68)">
+    <path d="M12 22 Q64 10 114 24 L114 168 Q64 154 12 166 Z" fill="#FAF4E8" stroke="#2F3E46" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M114 24 Q164 10 216 22 L216 166 Q164 154 114 168 Z" fill="#FFFDF8" stroke="#2F3E46" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Left page: rough crossed-out draft -->
+    <polygon points="40,94 84,54 90,104" fill="none" stroke="#52796F" stroke-width="2" stroke-dasharray="4 3"/>
+    <path d="M36 52 L92 108 M92 52 L36 108" stroke="#C96444" stroke-width="2.8" stroke-linecap="round" opacity=".75"/>
+    <path d="M34 126 H90 M34 140 H76" stroke="#2F3E46" stroke-width="1.8" stroke-linecap="round" opacity=".4"/>
+    <!-- Curved terracotta revision arrow -->
+    <path d="M96 42 Q128 18 150 42" stroke="#C96444" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M142 42 L152 44 L149 33" stroke="#C96444" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Right page: clean corrected diagram + check -->
+    <polygon points="138,108 164,56 196,108" fill="#52796F" fill-opacity=".2" stroke="#2F3E46" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="164" cy="56" r="4" fill="#C49A3A" stroke="#2F3E46" stroke-width="1.5"/>
+    <path d="M138 128 H194 M138 142 H182" stroke="#52796F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M180 120 L188 128 L202 110" stroke="#3F7668" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Wooden pencil -->
+  <g transform="translate(216 144) rotate(32)">
+    <rect x="0" y="0" width="14" height="92" rx="2" fill="#E9D8A6" stroke="#2F3E46" stroke-width="2"/>
+    <polygon points="0,92 14,92 7,108" fill="#FFFDF8" stroke="#2F3E46" stroke-width="2"/>
+    <polygon points="4,102 10,102 7,108" fill="#2F3E46"/>
+    <rect x="0" y="-10" width="14" height="10" rx="2" fill="#C96444" stroke="#2F3E46" stroke-width="2"/>
+  </g>
+</svg>

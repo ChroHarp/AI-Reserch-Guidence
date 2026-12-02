@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="wash6" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#C96444" stop-opacity=".16"/>
+      <stop offset="70%" stop-color="#52796F" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#C96444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="160" r="120" fill="url(#wash6)"/>
+  <!-- AI report parchment page -->
+  <g transform="translate(58 58)">
+    <rect x="0" y="0" width="156" height="196" rx="8" fill="#FFFDF8" stroke="#2F3E46" stroke-width="2.4"/>
+    <path d="M24 34 H126 M24 54 H132 M24 74 H116 M24 134 H128 M24 154 H104" stroke="#2F3E46" stroke-width="2.2" stroke-linecap="round" opacity=".38"/>
+    <!-- Highlighted flawed line -->
+    <rect x="20" y="92" width="114" height="24" rx="4" fill="#C96444" fill-opacity=".18"/>
+    <path d="M28 104 L44 100 L56 108 L72 98 L88 108 L108 102" stroke="#C96444" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Real botanical leaf specimen as counter-evidence -->
+  <g transform="translate(194 128)">
+    <path d="M22 108 C36 74 44 42 48 12" stroke="#2F3E46" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M48 14 C72 28 74 66 44 86 C20 68 24 32 48 14 Z" fill="#52796F" fill-opacity=".68" stroke="#2F3E46" stroke-width="2"/>
+    <path d="M46 34 L60 44 M44 52 L58 62 M45 44 L30 52" stroke="#2F3E46" stroke-width="1.4" opacity=".65"/>
+  </g>
+  <!-- Brass magnifying lens revealing the flaw -->
+  <g transform="translate(96 112)">
+    <line x1="72" y1="72" x2="108" y2="108" stroke="#2F3E46" stroke-width="9" stroke-linecap="round"/>
+    <line x1="72" y1="72" x2="108" y2="108" stroke="#8E4330" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="44" cy="44" r="38" fill="#FFF8F4" fill-opacity=".55" stroke="#C49A3A" stroke-width="6.5"/>
+    <circle cx="44" cy="44" r="38" stroke="#2F3E46" stroke-width="2.2"/>
+    <path d="M28 48 L38 38 L48 52 L60 36" stroke="#C96444" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="52" r="4" fill="#C96444"/>
+  </g>
+</svg>

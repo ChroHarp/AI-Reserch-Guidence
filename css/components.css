@@ -1,0 +1,348 @@
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35em;
+}
+.badge {
+  padding: .28em .75em;
+  border-radius: 999px;
+  background: #e4f0ec;
+  color: #1f4d42;
+  font-size: clamp(16px, 1.15cqw, 20px);
+  font-weight: 750;
+  white-space: nowrap;
+}
+.badge.reason { background: #233b39; color: #f8f7f2; }
+.badge.agent { background: #2d5275; color: #fff; }
+
+button, .launch {
+  padding: .4em .8em;
+  border: 1px solid #acb8af;
+  border-radius: 6px;
+  background: #fdfcf8;
+  color: #23463e;
+}
+button:enabled:hover, button[aria-pressed="true"] { background: #e3ede5; }
+button:disabled { opacity: .38; }
+.launch {
+  align-self: flex-start;
+  text-decoration: none;
+  color: #fff;
+  background: #245a72;
+  border-color: #245a72;
+  font-weight: 750;
+}
+.launch:hover { background: #1a495f; }
+
+.prompt, .timer {
+  min-width: 0;
+  flex: 1.12;
+  padding: clamp(19px, 2.1cqw, 34px);
+  background: var(--bg-parchment);
+  border-left: 6px solid var(--accent);
+  border-radius: 10px;
+}
+.prompt-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5em;
+}
+.prompt-header button { margin-left: auto; font-size: .82em; }
+.prompt-text { margin: .8em 0 0; line-height: 1.58; }
+.prompt mark {
+  padding-inline: .12em;
+  border-radius: 4px;
+  background: var(--bg-parchment-chip);
+  color: var(--text-heading);
+  font-weight: 750;
+  box-decoration-break: clone;
+}
+.clipboard-fallback { position: fixed; inset: 0 auto auto 0; opacity: 0; }
+.timer { flex: .78; text-align: center; }
+.timer output {
+  display: block;
+  color: var(--accent-ink);
+  font: 850 clamp(56px, 5.2cqw, 92px)/1.25 var(--font-mono);
+}
+.timer-actions { display: flex; justify-content: center; gap: .55em; margin-top: .55em; }
+.timer-message { min-height: 1.25em; margin: .4em 0 0; font-weight: 750; }
+
+/* Visual & blended botanical illustrations */
+.visual {
+  display: flex;
+  flex: 1.02;
+  min-width: 0;
+  min-height: 0;
+  max-height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  gap: .28em;
+}
+.image-open, .image-open:enabled:hover {
+  display: grid;
+  place-items: center;
+  flex: 0 1 auto;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: zoom-in;
+}
+.visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.visual.blend-art img {
+  mix-blend-mode: multiply;
+  filter: brightness(1.05) contrast(1.06);
+  -webkit-mask-image: radial-gradient(ellipse 94% 94% at 50% 50%, #000 76%, transparent 100%);
+  mask-image: radial-gradient(ellipse 94% 94% at 50% 50%, #000 76%, transparent 100%);
+  border-radius: 0;
+}
+.visual figcaption {
+  color: var(--text-muted);
+  text-align: center;
+  font-size: .82em;
+  line-height: 1.28;
+}
+.image-choices { display: flex; gap: .33em; font-size: .78em; }
+
+/* Properly sized organization logo */
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .8em;
+  margin-top: .7em;
+}
+.logos img {
+  height: clamp(44px, 3.6cqw, 62px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* Notion Command Center Editorial Diagram (P09) */
+.notion-hub-wrap {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .62em;
+}
+.notion-contrast {
+  display: flex;
+  align-items: center;
+  gap: .75em;
+  padding: .48em .9em;
+  border-radius: 10px;
+  background: rgb(201 100 68 / 10%);
+  border-left: 4px solid #c96444;
+  font-size: .88em;
+}
+.contrast-tag {
+  flex: 0 0 auto;
+  padding: .16em .6em;
+  border-radius: 999px;
+  background: #c96444;
+  color: #fff;
+  font-weight: 800;
+  font-size: .85em;
+}
+.contrast-text { font-weight: 700; color: var(--text-heading); }
+
+.notion-window {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  border: 1.5px solid rgb(30 50 49 / 20%);
+  background: linear-gradient(180deg, #fffefb, #f8f5ec);
+  box-shadow: 0 12px 30px rgb(30 50 49 / 9%);
+  overflow: hidden;
+}
+.notion-topbar {
+  display: flex;
+  align-items: center;
+  gap: .4em;
+  padding: .48em .9em;
+  background: #48665c;
+  color: #f8f7f2;
+  font-size: .82em;
+  font-weight: 800;
+}
+.notion-topbar .dot {
+  width: .58em;
+  height: .58em;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 45%);
+}
+.notion-win-title { margin-left: .4em; letter-spacing: .02em; }
+
+.notion-columns {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: rgb(30 50 49 / 12%);
+}
+.notion-col {
+  display: flex;
+  flex-direction: column;
+  padding: .75em .95em;
+  background: #fffefb;
+  font-size: .82em;
+}
+.notion-col-head {
+  display: flex;
+  align-items: center;
+  gap: .4em;
+  margin-bottom: .2em;
+}
+.notion-col-head h3 {
+  margin: 0;
+  font-size: 1.18em;
+  color: var(--accent-ink);
+  font-weight: 900;
+}
+.notion-icon { font-size: 1.15em; }
+.notion-col-sub {
+  margin: 0 0 .7em;
+  color: var(--text-muted);
+  font-size: .92em;
+}
+.notion-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: .52em;
+}
+.notion-list li {
+  padding: .45em .65em;
+  border-radius: 8px;
+  background: #f5f2e8;
+  border-left: 3px solid var(--accent);
+}
+.version-tree {
+  display: flex;
+  flex-direction: column;
+  gap: .28em;
+}
+.v-node {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+  padding: .38em .6em;
+  border-radius: 8px;
+  background: #f3f6f4;
+  border: 1px solid rgb(63 118 104 / 22%);
+  font-weight: 650;
+}
+.v-node span {
+  padding: .08em .45em;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: .84em;
+  font-weight: 800;
+}
+.v-node.final {
+  background: #e4f0ec;
+  border-color: var(--accent);
+}
+.v-arrow {
+  padding-left: .9em;
+  color: var(--accent-ink);
+  font-size: .85em;
+  font-weight: 750;
+}
+.status-rows {
+  display: flex;
+  flex-direction: column;
+  gap: .55em;
+}
+.status-pill {
+  padding: .48em .7em;
+  border-radius: 8px;
+  font-weight: 750;
+}
+.status-pill.done { background: #e3f2eb; color: #1e5945; }
+.status-pill.doing { background: #fbf1d8; color: #7a5512; }
+.status-pill.todo { background: #f2f4f3; color: #4d5d59; }
+
+/* Controls & dialogs */
+#controls {
+  position: fixed;
+  z-index: 2;
+  right: max(1.5vw, calc((100vw - 177.7778dvh) / 2 + 1.5vw));
+  bottom: max(10px, calc((100dvh - 56.25vw) / 2 + 10px));
+  display: flex;
+  gap: .36em;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 800;
+  opacity: .25;
+  transition: opacity .18s;
+}
+#controls:hover, #controls:focus-within { opacity: 1; }
+#controls kbd { font-family: inherit; opacity: .7; }
+
+dialog {
+  width: min(56rem, 94vw);
+  max-height: 86dvh;
+  overflow: auto;
+  padding: 1.15em 1.4em;
+  border: 1px solid #8fa998;
+  border-radius: 12px;
+  background: #fbfaf5;
+  color: var(--text-body);
+  font-size: 20px;
+}
+dialog::backdrop { background: rgb(23 41 34 / 70%); }
+dialog[data-type="image"] { width: min(76rem, 94vw); }
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1em;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1em;
+  padding-bottom: .55em;
+}
+.panel-header h2 { margin: 0; color: var(--text-heading); font-size: 1.38em; }
+.panel-header form { flex-shrink: 0; }
+.toc-module h3 { margin-bottom: .5em; color: #285c50; font-size: 1.13em; }
+.entries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45em; }
+.entry { text-align: left; }
+.entry[aria-current="page"] { color: #fff; background: #285c50; }
+.note-time { color: #285c50; font-weight: 800; }
+.note-text { white-space: pre-line; }
+.enlarged { display: block; max-width: 100%; max-height: 66vh; margin-inline: auto; object-fit: contain; }
+
+@media screen and (max-width: 990px) {
+  .image-open { max-height: 46vh; }
+  .visual { flex: 0 1 auto; }
+  .cover .image-open { max-height: 34vh; }
+  .prompt-side { height: auto; }
+  .notion-columns { grid-template-columns: 1fr; }
+  #controls { right: 8px; bottom: 8px; opacity: 1; }
+}
+@media screen and (max-width: 600px) {
+  .entries { grid-template-columns: 1fr; }
+  .visual figcaption { font-size: .88em; }
+}

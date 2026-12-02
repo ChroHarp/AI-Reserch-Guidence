@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dce3df">
+  <title>AI 工具在獨立研究指導中的應用</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="js/deck.js"></script>
+</head>
+<body>
+  <main id="deck" tabindex="-1" aria-label="研習簡報"></main>
+  <p id="status" role="status">正在載入簡報…</p>
+  <nav id="controls" aria-label="播放控制" hidden>
+    <button type="button" data-action="prev" title="上一步（←／Page Up）" aria-label="上一步">←</button>
+    <button type="button" data-action="next" title="下一步（→／空白鍵／Page Down）" aria-label="下一步">→</button>
+    <button type="button" data-action="menu" aria-keyshortcuts="G">目錄 <kbd>G</kbd></button>
+    <button type="button" data-action="notes" aria-keyshortcuts="N">備註 <kbd>N</kbd></button>
+    <button type="button" data-action="full" aria-keyshortcuts="F">全螢幕 <kbd>F</kbd></button>
+  </nav>
+  <dialog id="panel" aria-labelledby="panel-title">
+    <header class="panel-header">
+      <h2 id="panel-title"></h2>
+      <form method="dialog"><button type="submit">關閉 ×</button></form>
+    </header>
+    <div id="panel-body"></div>
+  </dialog>
+  <noscript>請啟用 JavaScript 以播放簡報。</noscript>
+</body>
+</html>

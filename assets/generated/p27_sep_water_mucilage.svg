@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="wash" cx="50%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#52796F" stop-opacity=".18"/>
+      <stop offset="70%" stop-color="#C96444" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#52796F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloudyWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#86A89D" stop-opacity=".38"/>
+      <stop offset="100%" stop-color="#52796F" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9D8A6"/>
+      <stop offset="100%" stop-color="#B88428"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="166" r="118" fill="url(#wash)"/>
+  <!-- Beaker tilting/pouring over brass strainer -->
+  <g transform="translate(88 52)">
+    <path d="M18 14 H126 L120 112 C119 121 112 126 102 126 H42 C32 126 25 121 24 112 Z" fill="#FFFDF8" fill-opacity=".78" stroke="#2F3E46" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M12 14 H132" stroke="#2F3E46" stroke-width="3" stroke-linecap="round"/>
+    <path d="M25 56 Q52 49 74 56 T122 54 L119 110 C118 118 112 123 102 123 H42 C32 123 26 118 25 110 Z" fill="url(#cloudyWater)"/>
+    <!-- Viscous green cactus mucilage strands -->
+    <path d="M44 68 C58 84 40 100 56 114" stroke="#3F7668" stroke-width="4.2" stroke-linecap="round" opacity=".65"/>
+    <path d="M72 62 C64 82 86 92 74 115" stroke="#52796F" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+    <path d="M98 70 C88 86 106 96 92 112" stroke="#3F7668" stroke-width="3.6" stroke-linecap="round" opacity=".6"/>
+    <!-- Cactus pad slice accent -->
+    <ellipse cx="110" cy="40" rx="18" ry="26" transform="rotate(18 110 40)" fill="#7FA08E" fill-opacity=".68" stroke="#2F3E46" stroke-width="2"/>
+    <circle cx="106" cy="34" r="1.5" fill="#2F3E46"/><circle cx="114" cy="46" r="1.5" fill="#2F3E46"/>
+    <!-- Graduation ticks -->
+    <path d="M34 72 H44 M34 88 H42 M34 104 H44" stroke="#2F3E46" stroke-width="1.6" stroke-linecap="round" opacity=".6"/>
+  </g>
+  <!-- Viscous mucilage clogging drops falling onto strainer -->
+  <path d="M150 180 C148 194 142 200 144 208" stroke="#52796F" stroke-width="4.5" stroke-linecap="round" opacity=".75"/>
+  <path d="M166 178 C168 192 174 198 171 206" stroke="#3F7668" stroke-width="3.8" stroke-linecap="round" opacity=".7"/>
+  <!-- Brass fine-mesh strainer -->
+  <g transform="translate(64 198)">
+    <path d="M36 16 H156 C152 44 126 62 96 62 C66 62 40 44 36 16 Z" fill="url(#brass)" fill-opacity=".32" stroke="#2F3E46" stroke-width="2.4" stroke-linejoin="round"/>
+    <ellipse cx="96" cy="16" rx="64" ry="10" fill="#F6F1E4" stroke="#2F3E46" stroke-width="2.4"/>
+    <path d="M160 16 H198" stroke="#2F3E46" stroke-width="4" stroke-linecap="round"/>
+    <path d="M174 16 H198" stroke="#B88428" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Mesh cross-hatch -->
+    <path d="M52 28 Q96 42 140 28 M62 40 Q96 52 130 40 M76 20 L84 58 M96 20 V60 M116 20 L108 58" stroke="#2F3E46" stroke-width="1.2" opacity=".45"/>
+    <!-- Clogged viscous blob on mesh -->
+    <path d="M74 17 C84 10 112 11 118 19 C110 25 82 25 74 17 Z" fill="#52796F" fill-opacity=".68" stroke="#2F3E46" stroke-width="1.6"/>
+    <!-- Terracotta warning droplets stuck below -->
+    <path d="M96 64 C91 72 91 78 96 78 C101 78 101 72 96 64 Z" fill="#C96444" fill-opacity=".75" stroke="#2F3E46" stroke-width="1.6"/>
+    <path d="M116 61 C113 67 113 72 116 72 C119 72 119 67 116 61 Z" fill="#52796F" fill-opacity=".65" stroke="#2F3E46" stroke-width="1.4"/>
+  </g>
+</svg>

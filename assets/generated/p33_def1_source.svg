@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="wash1" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#C96444" stop-opacity=".14"/>
+      <stop offset="70%" stop-color="#52796F" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#52796F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brassRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9D8A6"/>
+      <stop offset="100%" stop-color="#B88428"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="122" fill="url(#wash1)"/>
+  <!-- Open scientific journal -->
+  <g transform="translate(46 72)">
+    <path d="M14 26 Q64 14 114 28 L114 164 Q64 150 14 162 Z" fill="#FFFDF8" stroke="#2F3E46" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M114 28 Q164 14 214 26 L214 162 Q164 150 114 164 Z" fill="#F8F3E6" stroke="#2F3E46" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Left page abstract lines -->
+    <path d="M32 48 H94 M32 64 H88 M32 80 H92 M32 100 H76 M32 116 H94 M32 132 H84" stroke="#52796F" stroke-width="2.2" stroke-linecap="round" opacity=".5"/>
+    <!-- Right page diagram + chart -->
+    <rect x="132" y="46" width="64" height="44" rx="4" fill="#E4F0EC" stroke="#2F3E46" stroke-width="1.6"/>
+    <path d="M140 80 L156 62 L170 70 L188 54" stroke="#C96444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M132 108 H194 M132 124 H186 M132 140 H176" stroke="#2F3E46" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+  </g>
+  <!-- Small vial (dry powder) + wet bead comparison -->
+  <g transform="translate(212 66)">
+    <rect x="6" y="14" width="32" height="58" rx="6" fill="#FFFDF8" fill-opacity=".85" stroke="#2F3E46" stroke-width="2"/>
+    <rect x="10" y="6" width="24" height="10" rx="2" fill="#B88428" fill-opacity=".65" stroke="#2F3E46" stroke-width="1.8"/>
+    <path d="M8 48 Q22 44 36 48 V66 C36 69 34 70 30 70 H14 C10 70 8 69 8 66 Z" fill="#D4B46A" fill-opacity=".72"/>
+  </g>
+  <!-- Translucent wet hydrogel bead -->
+  <circle cx="240" cy="184" r="18" fill="#2E6F8E" fill-opacity=".35" stroke="#2F3E46" stroke-width="2"/>
+  <ellipse cx="234" cy="177" rx="5" ry="3" transform="rotate(-25 234 177)" fill="#fff" opacity=".7"/>
+  <!-- Brass magnifying glass over center -->
+  <g transform="translate(88 122)">
+    <line x1="86" y1="84" x2="128" y2="126" stroke="#2F3E46" stroke-width="9" stroke-linecap="round"/>
+    <line x1="86" y1="84" x2="128" y2="126" stroke="#8E4330" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="54" cy="54" r="44" fill="#E8F3EE" fill-opacity=".48" stroke="url(#brassRim)" stroke-width="7"/>
+    <circle cx="54" cy="54" r="44" stroke="#2F3E46" stroke-width="2.2"/>
+    <path d="M30 42 C36 28 50 22 64 24" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".75"/>
+    <!-- Highlighted condition line inside lens -->
+    <path d="M30 58 H78 M36 70 H68" stroke="#C96444" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

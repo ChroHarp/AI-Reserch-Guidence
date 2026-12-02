@@ -1,0 +1,18 @@
+:root {
+  --stage-bg: #dce3df;
+  --bg-canvas: linear-gradient(145deg, #fffffffa, #f8f6eefc), #faf8f2;
+  --bg-card: #fff;
+  --bg-parchment: #f6f1e4;
+  --bg-parchment-chip: #ead9af;
+  --text-heading: #1e3231;
+  --text-body: #25302e;
+  --text-muted: #52625e;
+  --border-subtle: rgb(30 50 49 / 16%);
+  --shadow-card: 0 6px 20px rgb(30 50 49 / 6%);
+  --accent-m1: #3f7668;
+  --accent-m2: #2e6f8e;
+  --accent-m3: #c96444;
+  --accent-m4: #b88428;
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}

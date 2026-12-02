@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="wash3" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#C49A3A" stop-opacity=".16"/>
+      <stop offset="70%" stop-color="#52796F" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#52796F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="162" r="120" fill="url(#wash3)"/>
+  <!-- Balance scale pillar & base -->
+  <path d="M114 252 H206 L196 238 H124 Z" fill="#C49A3A" fill-opacity=".7" stroke="#2F3E46" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="160" y1="68" x2="160" y2="238" stroke="#2F3E46" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="160" cy="68" r="8" fill="#E9D8A6" stroke="#2F3E46" stroke-width="2.2"/>
+  <!-- Crossbar -->
+  <path d="M58 96 Q160 82 262 96" stroke="#2F3E46" stroke-width="4" stroke-linecap="round"/>
+  <!-- Left pan (sprouting seedling — student growth) -->
+  <path d="M68 96 L46 184 M68 96 L90 184" stroke="#2F3E46" stroke-width="1.8"/>
+  <path d="M36 184 Q68 202 100 184 Z" fill="#E9D8A6" stroke="#2F3E46" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M68 184 V148" stroke="#2F3E46" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M68 164 C50 156 46 140 60 136 C68 140 70 154 68 164 Z" fill="#52796F" fill-opacity=".78" stroke="#2F3E46" stroke-width="1.8"/>
+  <path d="M68 154 C84 144 92 130 78 124 C70 128 67 142 68 154 Z" fill="#7FA08E" fill-opacity=".82" stroke="#2F3E46" stroke-width="1.8"/>
+  <!-- Right pan (evidence notebook — competition claims) -->
+  <path d="M252 96 L230 184 M252 96 L274 184" stroke="#2F3E46" stroke-width="1.8"/>
+  <path d="M220 184 Q252 202 284 184 Z" fill="#E9D8A6" stroke="#2F3E46" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="231" y="138" width="42" height="46" rx="4" fill="#FFFDF8" stroke="#2F3E46" stroke-width="2.2"/>
+  <path d="M238 150 H265 M238 160 H261" stroke="#2F3E46" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
+  <circle cx="256" cy="172" r="6" fill="#C96444" stroke="#2F3E46" stroke-width="1.5"/>
+</svg>
