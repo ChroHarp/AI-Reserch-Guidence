@@ -228,7 +228,7 @@ notes: 分享講者實際在 Gemini 與 ChatGPT 討論「黑白禁手棋」查�
 
 ---
 
-# 用逼問打破「不看文獻」＋收納查證
+# 用提問打破「不看文獻」＋收納查證
 module: 2
 duration: 4
 layout: T5
