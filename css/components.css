@@ -82,22 +82,11 @@ button:disabled { opacity: .38; }
   margin: 0;
   gap: .28em;
 }
-.image-open, .image-open:enabled:hover {
-  display: grid;
-  place-items: center;
-  flex: 0 1 auto;
-  min-height: 0;
-  max-width: 100%;
-  max-height: 100%;
-  background: transparent;
-  border: 0;
-  padding: 0;
-  cursor: zoom-in;
-}
 .visual img {
   display: block;
-  width: 100%;
-  height: 100%;
+  flex: 0 1 auto;
+  max-width: 100%;
+  max-height: 100%;
   min-height: 0;
   object-fit: contain;
   border-radius: 8px;
@@ -405,9 +394,9 @@ dialog[data-type="image"] { width: min(76rem, 94vw); }
 .enlarged { display: block; max-width: 100%; max-height: 66vh; margin-inline: auto; object-fit: contain; }
 
 @media screen and (max-width: 990px) {
-  .image-open { max-height: 46vh; }
   .visual { flex: 0 1 auto; }
-  .cover .image-open { max-height: 34vh; }
+  .visual img { max-height: 46vh; }
+  .cover .visual img { max-height: 34vh; }
   .prompt-side { height: auto; }
   .notion-columns { grid-template-columns: 1fr; }
   #controls { right: 8px; bottom: 8px; opacity: 1; }

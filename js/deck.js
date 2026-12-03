@@ -33,16 +33,9 @@ function isBlendable(src, slide) {
 function renderMedia(slide) {
   const figure = node("figure", "visual");
   if (isBlendable(slide.images[0][0], slide)) figure.classList.add("blend-art");
-  const open = node("button", "image-open");
   const image = picture(...slide.images[0]);
   const caption = node("figcaption", "", slide.images[0][1]);
-  open.append(image);
-  open.setAttribute("aria-label", "放大圖像");
-  open.addEventListener("click", event => {
-    event.stopPropagation();
-    openPanel(image.alt || slide.title, [picture(image.src, image.alt, "enlarged")], "image");
-  });
-  figure.append(open);
+  figure.append(image);
   if (slide.images[0][1] && !figure.classList.contains("blend-art")) figure.append(caption);
 
   let setMediaIndex = null;
@@ -482,6 +475,9 @@ function wireControls() {
     const slide = event.target.closest(".slide");
     if (!slide || event.target.closest("button, a, iframe, .embed-panel") || window.getSelection().toString()) return;
     stepDeck(1);
+  });
+  panel.addEventListener("click", event => {
+    if (event.target === panel) panel.close();
   });
   window.addEventListener("hashchange", openHash);
 }
