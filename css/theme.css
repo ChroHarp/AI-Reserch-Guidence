@@ -267,6 +267,41 @@ h1 {
 .cover .visual { flex: 1; }
 .cover figcaption { display: none; }
 
+/* Cover entrance choreography */
+@keyframes coverRise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes coverArtIn {
+  from { opacity: 0; transform: translateY(12px) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+.slide.cover.active .kicker { animation: coverRise .48s cubic-bezier(.22, 1, .36, 1) .04s both; }
+.slide.cover.active h1 { animation: coverRise .54s cubic-bezier(.22, 1, .36, 1) .12s both; }
+.slide.cover.active .item:first-child { animation: coverRise .52s cubic-bezier(.22, 1, .36, 1) .22s both; }
+.slide.cover.active .item:nth-child(2) { animation: coverRise .52s cubic-bezier(.22, 1, .36, 1) .30s both; }
+.slide.cover.active .logos { animation: coverRise .5s cubic-bezier(.22, 1, .36, 1) .38s both; }
+.slide.cover.active .cover-qr { animation: coverRise .52s cubic-bezier(.22, 1, .36, 1) .46s both; }
+.slide.cover.active .visual { animation: coverArtIn .68s cubic-bezier(.22, 1, .36, 1) .16s both; }
+
+/* Auto-animate the 1st card on reveal/grid slides without needing an extra click */
+@keyframes cardEnter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes cardArtEnter {
+  from { opacity: 0; transform: translateY(18px) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+.slide.active.reveal:not(.cover) .item:first-child:not(.future),
+.slide.active.T2:not(.cover) .item:first-child:not(.future),
+.slide.active.T3:not(.cover) .item:first-child:not(.future) {
+  animation: cardEnter .28s ease .05s both;
+}
+.slide.active.card-art .item:first-child:not(.future) {
+  animation: cardArtEnter .36s cubic-bezier(.22, 1, .36, 1) .06s both;
+}
+
 /* Paired botanical illustration cards (P02 card-art, reveal one-by-one) */
 .card-art .body {
   align-items: stretch;
@@ -706,6 +741,7 @@ h1 {
 }
 @media (prefers-reduced-motion: reduce) {
   .item { transition: none; }
+  .slide.active * { animation: none !important; }
 }
 
 @page { size: 16in 9in; margin: 0; }

@@ -242,7 +242,7 @@ function renderQr(slide) {
   });
 
   const info = node("div", "qr-info");
-  info.append(node("span", "qr-label", "線上簡報（點擊 QR Code 可放大）"), makeLink(url + " | " + url, "qr-url"));
+  info.append(node("span", "qr-label", "簡報連結"), makeLink(url + " | " + url, "qr-url"));
   box.append(openBtn, info);
   return box;
 }
@@ -255,6 +255,7 @@ function renderSlide(slide, index) {
   const backdrop = new URL("assets/botanical/image" + plates[slide.module - 1] + ".jpg", document.baseURI);
   article.style.setProperty("--plate", 'url("' + backdrop.href + '")');
   if (slide.variant) article.classList.add(slide.variant);
+  if (slide.reveal) article.classList.add("reveal");
   if (slide.images.length) article.classList.add("with-media");
   if (slide.embed) article.classList.add("with-embed");
 
